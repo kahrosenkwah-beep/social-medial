@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../DERAP"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../DRIZZY"
+		},
+		{
+			"path": "../MURIELLE"
+		},
+		{
+			"path": "../ROSE"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "DIMITRI"
+	}
+}

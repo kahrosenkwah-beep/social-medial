@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.muriel{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.text{
+    text-align: start;
+    font-style:italic;
+}
+.search{
+    border-radius: 10px;
+    padding-right: 20px;
+    text-align: start;
+    transform: scale(2);
+    
+}
+.new{
+    position: relative;
+    border: 1px solid;
+    border-radius: 15px;
+    padding: 5px;
+    right: 0%;
+    left: 10%;
+
+}
+.message{
+    position: relative;
+    right: 0%;
+    left: 15%;
+    
+}
+.noti{
+    position: relative;
+    right: 0%;
+    left: 6%;
+}
+.micro{
+    position: relative;
+    right: 2%;
+}
+.bar{
+    position: relative;
+    right: 3%;
+}

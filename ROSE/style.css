@@ -1,0 +1,168 @@
+*{
+    padding: 1px;
+    margin: 1px;
+    box-sizing: border-box;
+    
+     
+  
+} 
+body{
+    background:rgb(238, 235, 233);
+   
+}
+h1{
+    font-size: 20px;
+    position: relative;
+    bottom: 15px;
+    left: 20px;
+}
+.muriel{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.text{
+    text-align: start;
+    font-style:italic;
+}
+.search{
+    border-radius: 10px;
+    padding-right: 20px;
+    text-align: start;
+    transform: scale(2);
+    border-radius: 0;
+    
+}
+.new{
+    position: relative;
+    border: 1px solid;
+    border-radius: 15px;
+    padding: 5px;
+    right: 0%;
+    left: 10%;
+
+}
+.message{
+    position: relative;
+    right: 0%;
+    left: 15%;
+    
+}
+.noti{
+    position: relative;
+    right: 0%;
+    left: 6%;
+}
+.micro{
+    position: relative;
+    right: 2%;
+}
+.bar{
+    position: relative;
+    right: 3%;
+}
+
+.main-container {
+    padding: 10px;
+    margin: 30%;
+    border: 1px solid;
+     max-width: 50%;
+
+}
+
+
+    .containers{
+        border: 2px solid; 
+}
+
+
+
+.name{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+  text-shadow: 4px 4px 5px rgb(25, 45, 34);
+}
+
+
+.img{
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 30px;
+    width: 190px;
+    height: 190px;
+    margin: 20px;
+    position:absolute,1px;
+    top: 20px;
+    left: 180px;
+    border: 1px solid  rgba(0, 6, 11, 0);
+    background: linear-gradient(rgb(239, 113, 113),rgb(60, 186, 240),rgb(70, 231, 70),rgb(240, 105, 16));
+
+}
+.img img{
+    border-radius: 50%;
+    }
+.joychat{
+    position: relative;
+    width: 80px;
+    left: 30px;
+}
+.post{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    row-gap: 1px;
+    word-spacing: 29px;
+    text-shadow: 4px 4px 5px rgb(12, 12, 12); 
+}
+.functional{
+    display: flex;
+    justify-content: left;
+    align-items: start;
+    flex-direction: column;
+    column-gap: 20px;
+    
+}
+.functional ul{
+    list-style: none;
+    
+}
+.input-box li{
+    position: relative;
+   
+}
+.input-box li a i{
+position: absolute;
+right: 90px;
+   
+    
+}
+.input-box li a{
+text-decoration: none;
+color: black;
+font-weight: bold;
+padding-left: 20px;
+}
+.input-box li a:hover{
+    transition: 0.3s;
+    color: rgb(12, 229, 142);
+
+}
+.about {
+       
+width: 100%;
+white-space: normal;
+
+animation:type 1.5s steps(22) forwards
+
+}
+
+@keyframes type{
+    from{width: 0}}
+    a{
+
+    }
